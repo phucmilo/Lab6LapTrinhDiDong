@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891956515043",
+    "project_id": "datanewtest-2d3b7",
+    "storage_bucket": "datanewtest-2d3b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891956515043:android:2bd72532be8ccf3ac3f5d6",
+        "android_client_info": {
+          "package_name": "com.example.ketnoidata"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZxT4DFObr4IT4j37dZmFuG8IH1UjtZ3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
